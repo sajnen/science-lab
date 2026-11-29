@@ -12,6 +12,9 @@ Part of Kalpaka Studio. Live at https://kalpaka-studio.github.io/science-lab/
 | Quantum eraser | Physics | `site/demos/quantum-eraser/` |
 | Black hole up close | Physics | `site/demos/black-hole/` |
 | Hydrogen atom | Chemistry | `site/demos/hydrogen-atom/` |
+| Fourier epicycles | Maths | `site/demos/fourier-epicycles/` |
+| Galton board | Maths | `site/demos/galton-board/` |
+| Chaos: the double pendulum | Maths | `site/demos/chaos/` |
 
 ## Layout
 
