@@ -8,6 +8,7 @@ Part of Kalpaka Studio. Live at https://kalpaka-studio.github.io/science-lab/
 | Demo | Subject | Folder |
 |---|---|---|
 | Double-slit experiment | Physics | `site/demos/double-slit/` |
+| Gravitational lensing | Physics | `site/demos/gravitational-lensing/` |
 
 ## Layout
 
