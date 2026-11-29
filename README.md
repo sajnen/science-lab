@@ -9,6 +9,9 @@ Part of Kalpaka Studio. Live at https://kalpaka-studio.github.io/science-lab/
 |---|---|---|
 | Double-slit experiment | Physics | `site/demos/double-slit/` |
 | Gravitational lensing | Physics | `site/demos/gravitational-lensing/` |
+| Quantum eraser | Physics | `site/demos/quantum-eraser/` |
+| Black hole up close | Physics | `site/demos/black-hole/` |
+| Hydrogen atom | Chemistry | `site/demos/hydrogen-atom/` |
 
 ## Layout
 
