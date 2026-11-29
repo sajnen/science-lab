@@ -30,6 +30,25 @@ scripts/deploy-web.ps1   copies site/ into ../kalpaka-studio-site/science-lab an
 Pages are plain HTML, CSS and JavaScript with no build step and no external
 libraries, so they work offline and from `file://`.
 
+## Fourier drawing files
+
+The Fourier epicycles demo can save a drawing as `fourier-drawing.json` or as a share
+link (`.../fourier-epicycles/#d=...`). Both hold only the circles:
+
+```json
+{
+  "type": "kalpaka-fourier-drawing", "version": 1,
+  "circlesInUse": 80,
+  "visible": [[0, 0.28], [0.457, 0.66]],
+  "circles": [[1, 120.5, -33.2], [-1, 40.1, 12.7]]
+}
+```
+
+Each circle is `[k, x, y]`: it turns `k` times per loop and its arm starts at `(x, y)` pixels,
+so the picture is the sum of `(x + iy)·e^(2πikt)` for t from 0 to 1. `visible` lists the parts
+of the loop that are real strokes; the rest is drawn see-through. Links use a compact 16-bit
+binary form of the same data (version 2 in `pack()` / `unpack()`).
+
 ## Add a new demo
 
 1. Create `site/demos/<slug>/index.html`. Copying the double-slit page is the
